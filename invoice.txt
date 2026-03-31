@@ -1,0 +1,32 @@
+----- INVOICE -----
+Product ID: 1
+Quantity: 10
+Subtotal: 200.0
+Discount: 4.0
+Total: 196.0----- INVOICE -----
+Product ID: 2
+Quantity: 1
+Subtotal: 150.0
+Discount: 0.0
+Total: 150.0
+
+------------------------
+
+----- INVOICE -----
+Product ID: 2
+Quantity: 1
+Subtotal: 150.0
+Discount: 0.0
+Total: 150.0
+
+------------------------
+
+----- INVOICE -----
+Product ID: 1
+Quantity: 5
+Subtotal: 100.0
+Discount: 0.0
+Total: 100.0
+
+------------------------
+
